@@ -41,238 +41,234 @@ Part two.
 Get your audience ready.
 
 11
-00:00:34.820 --> 00:00:35.790
+00:00:34.820 --> 00:00:35.737
 Open Audience.
 
 12
-00:00:35.790 --> 00:00:39.741
-The free plan allows only one audience, and that is fine.
+00:00:35.737 --> 00:00:43.659
+You can create more than one audience, one for orders and one for abandoned checkouts, or use the same audience for both.
 
 13
-00:00:39.741 --> 00:00:43.691
-Use the same audience for orders and abandoned checkouts.
+00:00:43.659 --> 00:00:44.707
+It is up to you.
 
 14
-00:00:43.691 --> 00:00:47.780
-Bottle Nexus tags each contact, so you can tell them apart.
+00:00:44.707 --> 00:00:49.028
+Bottle Nexus tags each contact, so you can always tell them apart.
 
 15
-00:00:48.480 --> 00:00:52.728
+00:00:49.730 --> 00:00:53.978
 In the audience settings, open Audience fields and merge tags.
 
 16
-00:00:53.430 --> 00:01:01.175
+00:00:54.680 --> 00:01:02.425
 Add these text fields: checkout link, order total, order items, retailer name, order status and order source.
 
 17
-00:01:01.175 --> 00:01:06.006
+00:01:02.425 --> 00:01:07.256
 Use the same merge tags you see here, so Bottle Nexus can fill them.
 
 18
-00:01:06.710 --> 00:01:07.631
+00:01:07.960 --> 00:01:08.881
 Part three.
 
 19
-00:01:07.631 --> 00:01:10.478
+00:01:08.881 --> 00:01:11.728
 Connect the brand in Bottle Nexus.
 
 20
-00:01:11.180 --> 00:01:12.943
+00:01:12.430 --> 00:01:14.193
 Now go to Bottle Nexus.
 
 21
-00:01:12.943 --> 00:01:15.548
+00:01:14.193 --> 00:01:16.798
 Click Brands, and open your brand.
 
 22
-00:01:16.250 --> 00:01:21.489
+00:01:17.500 --> 00:01:22.739
 In Marketing Automation, pick Mailchimp as the service, and paste the API key.
 
 23
-00:01:21.489 --> 00:01:23.907
+00:01:22.739 --> 00:01:25.157
 Choose your audience for both lists.
 
 24
-00:01:23.907 --> 00:01:25.922
+00:01:25.157 --> 00:01:27.172
 The store name is set for you.
 
 25
-00:01:26.620 --> 00:01:31.612
+00:01:27.870 --> 00:01:32.862
 Click Get the added audience fields, to see every field Bottle Nexus fills.
 
 26
-00:01:32.310 --> 00:01:34.542
+00:01:33.560 --> 00:01:35.792
 Scroll down and click Save.
 
 27
-00:01:35.240 --> 00:01:36.120
+00:01:36.490 --> 00:01:37.370
 Part four.
 
 28
-00:01:36.120 --> 00:01:37.880
+00:01:37.370 --> 00:01:39.130
 Check that it works.
 
 29
-00:01:38.580 --> 00:01:41.645
+00:01:39.830 --> 00:01:42.895
 At checkout, the email box is ticked by default.
 
 30
-00:01:41.645 --> 00:01:45.156
+00:01:42.895 --> 00:01:46.406
 Only shoppers who keep it ticked are sent to Mailchimp.
 
 31
-00:01:45.860 --> 00:01:49.916
+00:01:47.110 --> 00:01:51.166
 To check an order, click More Actions, then Marketing Events.
 
 32
-00:01:50.620 --> 00:01:54.532
+00:01:51.870 --> 00:01:55.782
 The order and the Mailchimp event show Done when Mailchimp got them.
 
 33
-00:01:55.230 --> 00:01:57.628
+00:01:56.480 --> 00:01:58.878
 In Mailchimp, open Audience, Tags.
 
 34
-00:01:57.628 --> 00:02:03.270
+00:01:58.878 --> 00:02:04.520
 Contacts are tagged BottleNexus Order Placed, or BottleNexus Abandoned Checkout.
 
 35
-00:02:03.970 --> 00:02:04.832
+00:02:05.220 --> 00:02:06.082
 Part five.
 
 36
-00:02:04.832 --> 00:02:07.762
+00:02:06.082 --> 00:02:09.012
 Send cart reminders automatically.
 
 37
-00:02:08.460 --> 00:02:11.526
+00:02:09.710 --> 00:02:12.927
 Now let us send cart reminders automatically.
 
 38
-00:02:11.526 --> 00:02:14.796
+00:02:12.927 --> 00:02:16.358
 Go to Automations, and click Build from scratch.
 
 39
-00:02:14.796 --> 00:02:18.612
-Note that Mailchimp needs a paid plan to turn a flow on.
-
-40
-00:02:19.310 --> 00:02:22.478
+00:02:17.060 --> 00:02:20.228
 Name it Cart reminder, and click Choose a trigger.
 
-41
-00:02:23.180 --> 00:02:24.317
+40
+00:02:20.930 --> 00:02:22.067
 Pick Event API.
 
-42
-00:02:24.317 --> 00:02:27.500
+41
+00:02:22.067 --> 00:02:25.250
 This is how Bottle Nexus sends its events.
 
-43
-00:02:28.200 --> 00:02:32.250
+42
+00:02:25.950 --> 00:02:30.000
 Open Event name, and pick bottlenexus abandoned checkout.
 
-44
-00:02:32.250 --> 00:02:35.661
+43
+00:02:30.000 --> 00:02:33.411
 For a thank you flow, pick order placed instead.
 
-45
-00:02:35.661 --> 00:02:37.224
+44
+00:02:33.411 --> 00:02:34.974
 Then save the trigger.
 
-46
-00:02:37.920 --> 00:02:39.919
+45
+00:02:35.670 --> 00:02:37.669
 Drag Send email into the flow.
 
-47
-00:02:39.919 --> 00:02:42.184
+46
+00:02:37.669 --> 00:02:39.934
 Type the subject and preview text.
 
-48
-00:02:42.184 --> 00:02:45.315
+47
+00:02:39.934 --> 00:02:43.065
 Merge tags like first name and total work here.
 
-49
-00:02:45.315 --> 00:02:50.112
+48
+00:02:43.065 --> 00:02:47.862
 Then pick a template, and add a button linked to the checkout merge tag.
 
-50
-00:02:50.810 --> 00:02:52.582
+49
+00:02:48.560 --> 00:02:50.332
 The trigger runs the email.
 
-51
-00:02:52.582 --> 00:02:54.485
+50
+00:02:50.332 --> 00:02:52.235
 Add a time delay if you want.
 
-52
-00:02:54.485 --> 00:02:56.978
-Turning the flow on needs a paid plan.
+51
+00:02:52.235 --> 00:02:54.728
+When it looks right, turn the flow on.
 
-53
-00:02:57.680 --> 00:02:58.608
+52
+00:02:55.430 --> 00:02:56.358
 Part six.
 
-54
-00:02:58.608 --> 00:03:00.464
+53
+00:02:56.358 --> 00:02:58.214
 Launch a campaign.
 
-55
-00:03:01.160 --> 00:03:03.326
+54
+00:02:58.910 --> 00:03:01.076
 Now let us launch a campaign.
 
-56
-00:03:03.326 --> 00:03:07.136
+55
+00:03:01.076 --> 00:03:04.886
 Click Create, then Regular email, and Design Email.
 
-57
-00:03:07.840 --> 00:03:13.664
+56
+00:03:05.590 --> 00:03:11.414
 In To, open Send to, search BottleNexus, and tick BottleNexus Order Placed.
 
-58
-00:03:13.664 --> 00:03:14.440
+57
+00:03:11.414 --> 00:03:12.190
 Then Save.
 
-59
-00:03:15.140 --> 00:03:18.404
+58
+00:03:12.890 --> 00:03:16.154
 Type the subject and the preview text, then Save.
 
-60
-00:03:19.100 --> 00:03:22.937
+59
+00:03:16.850 --> 00:03:20.687
 Drag in blocks, and edit the text and the button.
 
-61
-00:03:22.937 --> 00:03:28.028
+60
+00:03:20.687 --> 00:03:25.778
 Replace or remove placeholder images, or Mailchimp will not send.
 
-62
-00:03:28.028 --> 00:03:29.516
+61
+00:03:25.778 --> 00:03:27.266
 Then Save and exit.
 
-63
-00:03:30.220 --> 00:03:33.039
+62
+00:03:27.970 --> 00:03:30.789
 Check the recipients and the send time.
 
-64
-00:03:33.039 --> 00:03:34.991
+63
+00:03:30.789 --> 00:03:32.741
 Send yourself a test email.
 
-65
-00:03:34.991 --> 00:03:36.148
+64
+00:03:32.741 --> 00:03:33.898
 Then click Send.
 
-66
-00:03:36.850 --> 00:03:37.585
+65
+00:03:34.600 --> 00:03:35.335
 Quick read.
 
-67
-00:03:37.585 --> 00:03:52.826
+66
+00:03:35.335 --> 00:03:50.576
 Your Mailchimp key goes into the brand page, every order and abandoned cart lands in your audience with a Bottle Nexus tag, a flow on the Bottle Nexus event sends cart reminders, and a campaign to the tag reaches past customers.
 
-68
-00:03:52.826 --> 00:03:53.494
+67
+00:03:50.576 --> 00:03:51.244
 That's it.
 
-69
-00:03:53.494 --> 00:03:54.898
+68
+00:03:51.244 --> 00:03:52.648
 You're ready to send.
 
