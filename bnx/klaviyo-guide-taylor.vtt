@@ -1,0 +1,334 @@
+WEBVTT
+
+1
+00:00:00.150 --> 00:00:01.185
+Hi, I'm Taylor.
+
+2
+00:00:01.185 --> 00:00:12.644
+In this video, we connect a Bottle Nexus brand to Klaviyo, check that orders and abandoned checkouts arrive, send cart reminders automatically, and launch a campaign.
+
+3
+00:00:12.644 --> 00:00:15.198
+It takes about ten minutes to set up.
+
+4
+00:00:15.900 --> 00:00:16.679
+Part one.
+
+5
+00:00:16.679 --> 00:00:19.188
+Get your API keys in Klaviyo.
+
+6
+00:00:19.890 --> 00:00:23.359
+In Klaviyo, open Settings, then API keys.
+
+7
+00:00:23.359 --> 00:00:25.389
+Copy the public API key.
+
+8
+00:00:25.389 --> 00:00:28.266
+Then click Create Private API Key.
+
+9
+00:00:28.970 --> 00:00:33.631
+Name the key Bottle Nexus, choose Full Access, and click Create.
+
+10
+00:00:33.631 --> 00:00:35.379
+Copy the key right away.
+
+11
+00:00:35.379 --> 00:00:37.346
+Klaviyo only shows it once.
+
+12
+00:00:38.050 --> 00:00:38.995
+Part two.
+
+13
+00:00:38.995 --> 00:00:40.570
+Make two lists.
+
+14
+00:00:41.270 --> 00:00:43.413
+Next, open Lists and segments.
+
+15
+00:00:43.413 --> 00:00:49.629
+You need two lists: one for people who ordered, and one for people who left their cart.
+
+16
+00:00:49.629 --> 00:00:50.558
+Click Create.
+
+17
+00:00:51.260 --> 00:00:54.831
+Pick List, and give it a clear name, like Order Placed.
+
+18
+00:00:54.831 --> 00:00:57.428
+Then do the same for Abandoned Checkout.
+
+19
+00:00:58.130 --> 00:01:02.761
+Open each list, go to Settings, then Consent, and choose Single opt-in.
+
+20
+00:01:02.761 --> 00:01:08.306
+Shoppers already said yes at checkout, so they should not get a second confirm email.
+
+21
+00:01:09.010 --> 00:01:09.931
+Part three.
+
+22
+00:01:09.931 --> 00:01:12.778
+Connect the brand in Bottle Nexus.
+
+23
+00:01:13.480 --> 00:01:15.243
+Now go to Bottle Nexus.
+
+24
+00:01:15.243 --> 00:01:17.848
+Click Brands, and open your brand.
+
+25
+00:01:18.550 --> 00:01:21.431
+Open the Marketing Automation section.
+
+26
+00:01:21.431 --> 00:01:23.326
+In Service, pick Klaviyo.
+
+27
+00:01:24.030 --> 00:01:28.158
+Paste the public key, and the private key you copied from Klaviyo.
+
+28
+00:01:28.860 --> 00:01:31.366
+Bottle Nexus loads your Klaviyo lists.
+
+29
+00:01:31.366 --> 00:01:35.388
+Pick the Order Placed list, then the Abandoned Checkout list.
+
+30
+00:01:36.090 --> 00:01:39.326
+Scroll to the bottom of the page and click Save.
+
+31
+00:01:39.326 --> 00:01:43.506
+From now on, new orders and abandoned checkouts go to Klaviyo.
+
+32
+00:01:44.210 --> 00:01:45.090
+Part four.
+
+33
+00:01:45.090 --> 00:01:46.850
+Check that it works.
+
+34
+00:01:47.550 --> 00:01:52.345
+At checkout, the box Send me news and offers by email is ticked by default.
+
+35
+00:01:52.345 --> 00:01:55.734
+Only shoppers who keep it ticked are sent to Klaviyo.
+
+36
+00:01:56.430 --> 00:02:01.326
+To check an order, open it, click More Actions, then Marketing Events.
+
+37
+00:02:02.030 --> 00:02:04.404
+Here you see what Bottle Nexus sent.
+
+38
+00:02:04.404 --> 00:02:06.118
+Done means Klaviyo got it.
+
+39
+00:02:06.118 --> 00:02:08.294
+Click View Logs to see each step.
+
+40
+00:02:08.990 --> 00:02:14.806
+If the shopper unticked the email box, the event is canceled, and the reason says so.
+
+41
+00:02:14.806 --> 00:02:15.969
+That is expected.
+
+42
+00:02:15.969 --> 00:02:18.638
+They did not agree to marketing emails.
+
+43
+00:02:19.340 --> 00:02:22.394
+In Klaviyo, open Metrics and search BottleNexus.
+
+44
+00:02:22.394 --> 00:02:27.356
+Abandoned Checkout and Order Placed are the events you will use in your flows.
+
+45
+00:02:28.060 --> 00:02:28.922
+Part five.
+
+46
+00:02:28.922 --> 00:02:31.852
+Send cart reminders automatically.
+
+47
+00:02:32.550 --> 00:02:35.817
+Now let us send cart reminders automatically.
+
+48
+00:02:35.817 --> 00:02:38.358
+Go to Flows, and click Create flow.
+
+49
+00:02:39.060 --> 00:02:40.932
+Click Build your own.
+
+50
+00:02:41.630 --> 00:02:45.614
+Give it a name, like Cart reminder, and click Create flow.
+
+51
+00:02:46.310 --> 00:02:51.398
+For the trigger, open Your metrics, and pick BottleNexus Abandoned Checkout.
+
+52
+00:02:52.100 --> 00:02:57.164
+Check the metric, choose how often someone can enter again, and click Save.
+
+53
+00:02:57.860 --> 00:03:00.781
+Under the trigger, click plus to add an email.
+
+54
+00:03:00.781 --> 00:03:07.196
+Bottle Nexus already waits one hour before sending an abandoned checkout, so a short delay is enough.
+
+55
+00:03:07.900 --> 00:03:12.412
+Type a subject line and preview text, then click Select template.
+
+56
+00:03:13.110 --> 00:03:16.734
+Search for cart, and pick an abandoned cart template.
+
+57
+00:03:17.430 --> 00:03:19.047
+Click the product table.
+
+58
+00:03:19.047 --> 00:03:24.705
+Set it to Dynamic, the row collection to event dot items, and the row alias to item.
+
+59
+00:03:24.705 --> 00:03:29.622
+Klaviyo templates come with a Shopify value, so make sure you replace it.
+
+60
+00:03:30.320 --> 00:03:33.917
+Click the button, and set its link to the recovery url.
+
+61
+00:03:33.917 --> 00:03:37.448
+It opens the shopper's own checkout, with their items.
+
+62
+00:03:38.150 --> 00:03:44.342
+For the product picture, open Dynamic image, type item dot product dot image, and save.
+
+63
+00:03:45.040 --> 00:03:47.748
+Click Preview, and pick a real event.
+
+64
+00:03:47.748 --> 00:03:49.432
+The cart items show up.
+
+65
+00:03:50.130 --> 00:03:52.049
+Click Review and turn on.
+
+66
+00:03:52.049 --> 00:03:56.040
+Check the preview, set the status to Live, and save.
+
+67
+00:03:56.040 --> 00:03:58.266
+The flow now sends by itself.
+
+68
+00:03:58.970 --> 00:03:59.898
+Part six.
+
+69
+00:03:59.898 --> 00:04:01.754
+Launch a campaign.
+
+70
+00:04:02.450 --> 00:04:04.544
+Now let us launch a campaign.
+
+71
+00:04:04.544 --> 00:04:08.009
+A campaign is an email you send once, to a list.
+
+72
+00:04:08.009 --> 00:04:11.114
+Go to Campaigns, and click Create campaign.
+
+73
+00:04:11.810 --> 00:04:15.338
+Choose Single channel, Email, and Continue.
+
+74
+00:04:16.040 --> 00:04:20.144
+In Send to, pick your Bottle Nexus orders list, then Next.
+
+75
+00:04:20.840 --> 00:04:24.536
+Type the subject and the preview text, and pick a template.
+
+76
+00:04:25.240 --> 00:04:27.729
+Edit the text, pictures and buttons.
+
+77
+00:04:27.729 --> 00:04:29.872
+Click Next when it looks right.
+
+78
+00:04:30.570 --> 00:04:32.834
+Check how many people will get it.
+
+79
+00:04:32.834 --> 00:04:36.762
+Then click Schedule or send, to send it now or pick a time.
+
+80
+00:04:37.460 --> 00:04:38.206
+Quick read.
+
+81
+00:04:38.206 --> 00:04:50.550
+Klaviyo keys go into the brand page, orders and abandoned carts flow into your two lists, a Live flow sends the cart reminder by itself, and a campaign is a one-time email to a list.
+
+82
+00:04:50.550 --> 00:04:51.228
+That's it.
+
+83
+00:04:51.228 --> 00:04:52.652
+You're ready to send.
+
