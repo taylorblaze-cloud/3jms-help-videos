@@ -1,0 +1,302 @@
+WEBVTT
+
+1
+00:00:00.150 --> 00:00:01.180
+Hi, I'm Taylor.
+
+2
+00:00:01.180 --> 00:00:13.064
+In this video, we connect a Bottle Nexus brand to ActiveCampaign, check that orders and abandoned checkouts arrive, send cart reminders automatically, and launch a campaign.
+
+3
+00:00:13.064 --> 00:00:15.606
+It takes about ten minutes to set up.
+
+4
+00:00:16.310 --> 00:00:17.026
+Part one.
+
+5
+00:00:17.026 --> 00:00:19.574
+Get your keys in ActiveCampaign.
+
+6
+00:00:20.270 --> 00:00:24.136
+In ActiveCampaign, open Settings, then Developer.
+
+7
+00:00:24.136 --> 00:00:26.582
+Copy the URL, and copy the key.
+
+8
+00:00:27.280 --> 00:00:30.680
+Next, open Website, Site Tracking, Event Tracking.
+
+9
+00:00:30.680 --> 00:00:33.060
+Turn it on, and copy the event key.
+
+10
+00:00:33.060 --> 00:00:37.072
+The Bottle Nexus events show up here after the first order.
+
+11
+00:00:37.770 --> 00:00:40.720
+On the same page, look at the tracking code.
+
+12
+00:00:40.720 --> 00:00:43.738
+The number after set account is your act I D.
+
+13
+00:00:43.738 --> 00:00:44.274
+Copy it.
+
+14
+00:00:44.970 --> 00:00:45.740
+Part two.
+
+15
+00:00:45.740 --> 00:00:47.538
+Get your lists ready.
+
+16
+00:00:48.240 --> 00:00:50.019
+Open Contacts, then Lists.
+
+17
+00:00:50.019 --> 00:00:57.753
+You can create more than one list, one for orders and one for abandoned checkouts, or use the same list for both.
+
+18
+00:00:57.753 --> 00:00:58.848
+It is up to you.
+
+19
+00:00:59.550 --> 00:01:05.094
+To create a list, type a name, pick the channel, add your website, and save.
+
+20
+00:01:05.790 --> 00:01:11.738
+In Contacts, Fields, you find the fields Bottle Nexus fills, like the checkout recovery link.
+
+21
+00:01:11.738 --> 00:01:14.680
+Each one has a tag you can use in your emails.
+
+22
+00:01:14.680 --> 00:01:16.854
+Bottle Nexus creates them for you.
+
+23
+00:01:17.550 --> 00:01:18.471
+Part three.
+
+24
+00:01:18.471 --> 00:01:21.318
+Connect the brand in Bottle Nexus.
+
+25
+00:01:22.020 --> 00:01:23.783
+Now go to Bottle Nexus.
+
+26
+00:01:23.783 --> 00:01:26.388
+Click Brands, and open your brand.
+
+27
+00:01:27.090 --> 00:01:31.433
+In Marketing Automation, pick ActiveCampaign as the service.
+
+28
+00:01:31.433 --> 00:01:33.315
+Paste the URL and the key.
+
+29
+00:01:33.315 --> 00:01:36.282
+Then paste the event key and the act I D.
+
+30
+00:01:36.980 --> 00:01:38.973
+Your lists load by themselves.
+
+31
+00:01:38.973 --> 00:01:43.292
+Choose the list for orders, and the list for abandoned checkouts.
+
+32
+00:01:43.990 --> 00:01:49.606
+Click Get the added custom contact fields, to see every field Bottle Nexus fills.
+
+33
+00:01:50.310 --> 00:01:52.542
+Scroll down and click Save.
+
+34
+00:01:53.240 --> 00:01:54.120
+Part four.
+
+35
+00:01:54.120 --> 00:01:55.880
+Check that it works.
+
+36
+00:01:56.580 --> 00:01:59.641
+At checkout, the email box is ticked by default.
+
+37
+00:01:59.641 --> 00:02:03.468
+Only shoppers who keep it ticked are sent to ActiveCampaign.
+
+38
+00:02:04.170 --> 00:02:08.226
+To check an order, click More Actions, then Marketing Events.
+
+39
+00:02:08.930 --> 00:02:13.466
+The order and the ActiveCampaign event show Done when ActiveCampaign got them.
+
+40
+00:02:14.170 --> 00:02:16.595
+In ActiveCampaign, open the contact.
+
+41
+00:02:16.595 --> 00:02:21.310
+Recent activities shows the Bottle Nexus event and the list it joined.
+
+42
+00:02:21.310 --> 00:02:24.274
+The order details are in the contact fields.
+
+43
+00:02:24.970 --> 00:02:25.832
+Part five.
+
+44
+00:02:25.832 --> 00:02:28.762
+Send cart reminders automatically.
+
+45
+00:02:29.460 --> 00:02:32.630
+Now let us send cart reminders automatically.
+
+46
+00:02:32.630 --> 00:02:36.012
+Go to Automations, and click Start from scratch.
+
+47
+00:02:36.710 --> 00:02:38.946
+Pick the trigger Event is recorded.
+
+48
+00:02:38.946 --> 00:02:41.630
+This is how Bottle Nexus sends its events.
+
+49
+00:02:42.330 --> 00:02:50.008
+Pick BottleNexus abandoned checkout, and set it to run multiple times, so a shopper gets a reminder each time.
+
+50
+00:02:50.008 --> 00:02:50.706
+Then save.
+
+51
+00:02:51.410 --> 00:02:54.290
+Click the plus under the trigger, and pick Wait.
+
+52
+00:02:54.990 --> 00:02:59.022
+Choose how long to wait, for example three hours, and save.
+
+53
+00:02:59.720 --> 00:03:02.909
+Click the plus again, and pick Send an email.
+
+54
+00:03:02.909 --> 00:03:05.105
+Type the subject and preheader.
+
+55
+00:03:05.105 --> 00:03:07.302
+Tags like first name work here.
+
+56
+00:03:07.302 --> 00:03:10.136
+Check the sender, then click Edit email.
+
+57
+00:03:10.840 --> 00:03:12.072
+Click the button.
+
+58
+00:03:12.072 --> 00:03:17.143
+Set its link to the checkout recovery U R L tag, and change the label.
+
+59
+00:03:17.143 --> 00:03:18.520
+Then save and exit.
+
+60
+00:03:19.220 --> 00:03:21.828
+The trigger runs the wait, then the email.
+
+61
+00:03:21.828 --> 00:03:24.932
+When it looks right, set the automation to Active.
+
+62
+00:03:25.630 --> 00:03:26.558
+Part six.
+
+63
+00:03:26.558 --> 00:03:28.414
+Launch a campaign.
+
+64
+00:03:29.110 --> 00:03:31.275
+Now let us launch a campaign.
+
+65
+00:03:31.275 --> 00:03:35.158
+Open Email, Campaigns, and click Start from scratch.
+
+66
+00:03:35.860 --> 00:03:39.292
+Type a name, keep Standard, and click Next.
+
+67
+00:03:39.990 --> 00:03:42.883
+Pick your order placed list, and who to send to.
+
+68
+00:03:42.883 --> 00:03:45.414
+The number of contacts shows on the right.
+
+69
+00:03:46.110 --> 00:03:48.612
+Type the subject and check the sender.
+
+70
+00:03:48.612 --> 00:03:51.641
+Click Create with email designer to design it.
+
+71
+00:03:51.641 --> 00:03:53.814
+When it is ready, click Send now.
+
+72
+00:03:54.510 --> 00:03:55.252
+Quick read.
+
+73
+00:03:55.252 --> 00:04:12.794
+Your ActiveCampaign URL, key, event key and actid go into the brand page, every order and abandoned cart lands in your list with a Bottle Nexus event and tag, an automation on that event sends cart reminders, and a campaign to your list reaches past customers.
+
+74
+00:04:12.794 --> 00:04:13.469
+That's it.
+
+75
+00:04:13.469 --> 00:04:14.886
+You're ready to send.
+
